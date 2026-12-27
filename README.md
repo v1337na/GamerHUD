@@ -8,8 +8,8 @@
 
 Перейдите на страницу **[Releases](https://github.com)** или скачайте нужные файлы напрямую:
 
-- **Для Windows 10 / 11:** [Скачать GamerHUD_PC_Agent_Setup.exe](https://github.com) *(установщик с треем, окном логов, встроенным ADB и авто-настройкой брандмауэра)*
-- **Для Android:** [Скачать app-debug.apk](https://github.com)
+- **Для Windows 10 / 11:** [Скачать GamerHUD_PC_Setup.exe](https://github.com) *(установщик с треем, окном логов, встроенным ADB и авто-настройкой брандмауэра)*
+- **Для Android:** [Скачать GamerHUD.apk](https://github.com)
 
 ---
 
